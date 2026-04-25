@@ -12,7 +12,7 @@
 
 既に動くデモを作成しました。以下のURLからご確認いただけます。
 
-**デモURL：** [デプロイ後に記入]
+**デモURL：** [https://construction-estimate-ai.streamlit.app]
 
 **機能の流れ：**
 1. 図面・資料（PDF・画像）をアップロード
