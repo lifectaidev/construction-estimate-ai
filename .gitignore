@@ -1,1 +1,6 @@
 .streamlit/secrets.toml
+.DS_Store
+files.zip
+*.xlsx
+*.png
+*.jpg
