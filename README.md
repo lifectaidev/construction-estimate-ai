@@ -2,10 +2,6 @@
 
 図面・資料（PDF/画像）をアップロードするだけで、GPT-4o Vision が積算して見積書（Excel）を自動生成する Streamlit アプリです。
 
-## デモ
-
-> デプロイ後にURLをここに貼る
-
 ## 機能
 
 - 📄 PDF・画像（PNG/JPG）のアップロード対応（複数ファイル可）
@@ -18,7 +14,7 @@
 ## セットアップ
 
 ```bash
-git clone https://github.com/lifectai/construction-estimate-ai.git
+git clone https://github.com/lifectaidev/construction-estimate-ai.git
 cd construction-estimate-ai
 pip install -r requirements.txt
 ```
@@ -43,4 +39,4 @@ streamlit run app.py
 
 ## 開発者
 
-[lifectai](https://github.com/lifectai) — 福祉施設運営 × AI 開発
+[lifectaidev](https://github.com/lifectaidev) — 福祉施設運営 × AI 開発
