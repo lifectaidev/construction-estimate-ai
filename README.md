@@ -2,6 +2,10 @@
 
 図面・資料（PDF/画像）をアップロードするだけで、GPT-4o Vision が積算して見積書（Excel）を自動生成する Streamlit アプリです。
 
+## 🚀 デモ
+
+実際に動くアプリはこちら → https://construction-ai-demo.streamlit.app
+
 ## 機能
 
 - 📄 PDF・画像（PNG/JPG）のアップロード対応（複数ファイル可）
